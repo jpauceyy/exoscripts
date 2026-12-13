@@ -1,0 +1,111 @@
+/* Intro splash: the EXO mark draws in, fills, then the screen lifts away. */
+@layer components {
+  .splash {
+    display: none;
+  }
+  .exo-splash .splash {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: grid;
+    place-items: center;
+    background:
+      radial-gradient(60% 50% at 50% 45%, #32b9ff1f, transparent 70%),
+      var(--exo-bg);
+    transition:
+      opacity 0.6s var(--ease-in-out),
+      transform 0.9s var(--ease-in-out),
+      visibility 0s linear 0.9s;
+    /* Failsafe: never trap the visitor if JS fails to dismiss it. */
+    animation: splash-failsafe 0.01s linear 6s forwards;
+  }
+  .exo-splash.exo-splash-lock,
+  .exo-splash {
+    overflow: hidden;
+  }
+  .exo-splash .splash.is-leaving {
+    opacity: 0;
+    transform: scale(1.04);
+    visibility: hidden;
+    pointer-events: none;
+  }
+  /* Hold the hero entrance until the splash has gone. */
+  .exo-splash [data-intro],
+  .exo-splash .site-logo {
+    animation-play-state: paused !important;
+  }
+
+  .splash__stage {
+    display: grid;
+    gap: 1.5rem;
+    justify-items: center;
+    width: min(70vw, 22rem);
+  }
+  .splash__logo {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    filter: drop-shadow(0 0 22px #32b9ff40);
+  }
+  .splash__logo g:nth-of-type(1) {
+    --c: #e9edf2;
+  }
+  .splash__logo g:nth-of-type(2) {
+    --c: #32b9ff;
+  }
+  .splash__logo path {
+    fill: var(--c);
+    fill-opacity: 0;
+    stroke: var(--c);
+    stroke-width: 7;
+    stroke-linejoin: round;
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation:
+      splash-draw 1.5s var(--ease-in-out) forwards,
+      splash-fill 0.7s ease-out 1.15s forwards;
+  }
+  .splash__logo g:nth-of-type(2) path {
+    animation-delay: 0.25s, 1.3s;
+  }
+  .splash__bar {
+    width: 100%;
+    height: 1px;
+    background: var(--exo-line);
+    overflow: hidden;
+  }
+  .splash__bar:after {
+    content: "";
+    display: block;
+    height: 100%;
+    background: var(--exo-blue);
+    box-shadow: 0 0 12px var(--exo-blue-glow);
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: splash-bar 2.1s var(--ease-in-out) forwards;
+  }
+
+  @keyframes splash-draw {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes splash-fill {
+    to {
+      fill-opacity: 1;
+      stroke-opacity: 0;
+    }
+  }
+  @keyframes splash-bar {
+    to {
+      transform: scaleX(1);
+    }
+  }
+  @keyframes splash-failsafe {
+    to {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+  }
+}

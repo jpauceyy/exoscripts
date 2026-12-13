@@ -8,6 +8,7 @@ import { createSmoothScroll, initHeaderAndAnchors } from './smooth-scroll.js';
 import { initReveals } from './reveal.js';
 import { initPins } from './pins.js';
 import { initSliders } from './slider.js';
+import { initSplash } from './splash.js';
 
 gsap.registerPlugin(ScrollTrigger);
 ScrollTrigger.config({ ignoreMobileResize: true });
@@ -47,6 +48,7 @@ if (html.classList.contains('exo-3d') && !hasStage) {
   }
 }
 
+initSplash();
 initConsent();
 initAnalytics();
 

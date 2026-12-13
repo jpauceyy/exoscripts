@@ -12,6 +12,9 @@
 	<script>
 (function(d,w){var h=d.documentElement,m=w.matchMedia,r=m&&m('(prefers-reduced-motion: reduce)').matches,c=navigator.connection||{},n=navigator,low=(n.deviceMemory&&n.deviceMemory<4&&m('(pointer: coarse)').matches)||c.saveData,gl='WebGL2RenderingContext' in w;h.classList.remove('no-js');h.classList.add('exo-js',r?'exo-reduced':'exo-motion',(!r&&gl&&!low)?'exo-3d':'exo-static');w.dataLayer=w.dataLayer||[];})(document,window);
 </script>
+	<script>
+(function(){try{var h=document.documentElement;if(h.classList.contains('exo-reduced')||sessionStorage.getItem('exo_splash'))return;h.classList.add('exo-splash')}catch(e){}})();
+</script>
 	<link rel="preload" href="/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" href="/fonts/unbounded-latin-var.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" as="image" type="image/webp" href="/img/posters/hero-mobile.webp" media="(max-width: 767px), (max-aspect-ratio: 9/10)" fetchpriority="high">
@@ -37,6 +40,9 @@
 	<script type="module" src="/src/js/main.js"></script>
 </head>
 <body class="home page">
+	<div class="splash" data-splash aria-hidden="true">
+		<div class="splash__stage"><div class="splash__bar"></div></div>
+	</div>
 	<div id="exo-stage" class="exo-stage" data-exo-stage>
 		<picture class="exo-stage__poster">
 			<source media="(max-width: 767px), (max-aspect-ratio: 9/10)" type="image/webp" width="900" height="2000" srcset="/img/posters/hero-mobile.webp">
