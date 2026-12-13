@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en-GB" class="no-js">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>EXO SCRIPTS | Warzone &amp; MW4 scripts for XIM MATRIX</title>
+	<meta name="description" content="Call of Duty scripts for XIM MATRIX. EXO SCRIPTS for Warzone and Modern Warfare 4 — get access, updates and setup help in our Discord.">
+	<meta name="robots" content="index, follow, max-image-preview:large">
+	<link rel="canonical" href="https://exoscripts.com/">
+	<meta name="theme-color" content="#080A0E">
+	<meta name="color-scheme" content="dark">
+	<script>
+(function(d,w){var h=d.documentElement,m=w.matchMedia,r=m&&m('(prefers-reduced-motion: reduce)').matches,c=navigator.connection||{},n=navigator,low=(n.deviceMemory&&n.deviceMemory<4&&m('(pointer: coarse)').matches)||c.saveData,gl='WebGL2RenderingContext' in w;h.classList.remove('no-js');h.classList.add('exo-js',r?'exo-reduced':'exo-motion',(!r&&gl&&!low)?'exo-3d':'exo-static');w.dataLayer=w.dataLayer||[];})(document,window);
+</script>
+	<link rel="preload" href="/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="/fonts/unbounded-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" as="image" type="image/webp" href="/img/posters/hero-mobile.webp" media="(max-width: 767px), (max-aspect-ratio: 9/10)" fetchpriority="high">
+	<link rel="preload" as="image" type="image/webp" href="/img/posters/hero.webp" media="(min-width: 768px) and (min-aspect-ratio: 9/10)" fetchpriority="high">
+	<link rel="icon" href="/img/logo/favicon.svg" type="image/svg+xml">
+	<link rel="apple-touch-icon" href="/img/logo/exo-logo.png">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="EXO SCRIPTS">
+	<meta property="og:title" content="EXO SCRIPTS | Warzone &amp; MW4 scripts for XIM MATRIX">
+	<meta property="og:description" content="Call of Duty scripts for XIM MATRIX. EXO SCRIPTS for Warzone and Modern Warfare 4 — get access, updates and setup help in our Discord.">
+	<meta property="og:url" content="https://exoscripts.com/">
+	<meta property="og:image" content="https://exoscripts.com/img/og/exo-og.jpg">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
+	<meta property="og:image:alt" content="EXO SCRIPTS — XIM MATRIX adapter on a dark stage">
+	<meta property="og:locale" content="en_GB">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="EXO SCRIPTS | Warzone &amp; MW4 scripts for XIM MATRIX">
+	<meta name="twitter:description" content="Call of Duty scripts for XIM MATRIX. EXO SCRIPTS for Warzone and Modern Warfare 4 — get access, updates and setup help in our Discord.">
+	<meta name="twitter:image" content="https://exoscripts.com/img/og/exo-og.jpg">
+	<meta name="twitter:image:alt" content="EXO SCRIPTS — XIM MATRIX adapter on a dark stage">
+	<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://exoscripts.com/#organization","name":"EXO SCRIPTS","url":"https://exoscripts.com/","logo":{"@type":"ImageObject","url":"https://exoscripts.com/img/logo/exo-logo.png"}},{"@type":"WebSite","@id":"https://exoscripts.com/#website","url":"https://exoscripts.com/","name":"EXO SCRIPTS","publisher":{"@id":"https://exoscripts.com/#organization"},"inLanguage":"en-GB"},{"@type":"WebPage","@id":"https://exoscripts.com/#webpage","url":"https://exoscripts.com/","name":"EXO SCRIPTS | Warzone & MW4 scripts for XIM MATRIX","description":"Call of Duty scripts for XIM MATRIX. EXO SCRIPTS for Warzone and Modern Warfare 4 — get access, updates and setup help in our Discord.","isPartOf":{"@id":"https://exoscripts.com/#website"},"about":{"@id":"https://exoscripts.com/#organization"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://exoscripts.com/img/og/exo-og.jpg"},"inLanguage":"en-GB"}]}</script>
+	<script type="module" src="/src/js/main.js"></script>
+</head>
+<body class="home page">
+	<div id="exo-stage" class="exo-stage" data-exo-stage>
+		<picture class="exo-stage__poster">
+			<source media="(max-width: 767px), (max-aspect-ratio: 9/10)" type="image/webp" width="900" height="2000" srcset="/img/posters/hero-mobile.webp">
+			<source type="image/webp" srcset="/img/posters/hero.webp">
+			<img src="/img/posters/hero.webp" width="2880" height="1200"
+				alt="XIM MATRIX mouse and keyboard adapter"
+				fetchpriority="high" decoding="async">
+		</picture>
+		<div class="exo-stage__canvas" aria-hidden="true"></div>
+	</div>
+	
+	<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-header>
+	<div class="site-header__inner">
+		<a class="site-logo" href="/" aria-label="EXO SCRIPTS — home" data-logo>
+			<svg class="site-logo__mark" viewBox="0 0 425 313" aria-hidden="true" focusable="false"><g fill="#E9EDF2" transform="translate(-12 -12) scale(0.25)"><path d="M839,49l34,0l6,4l13,19l10,14l7,10l12,17l9,13l21,30l10,14l9,13l7,10l24,34l13,19l7,10l9,13l21,30l8,11l8,12l10,14l9,12l8,12l11,16l5,0l2-5l8-11l13-18l8-12l6-8l11-16l10-14l24-34l9-13l8-12l10-14l10-15l7-10l12-16l9-14l6-8l7-10l9-13l13-18l7-11l8-11l13-18l7-11l10-13l2-1l40-1l367,0l2,4l-11,15l-7,11l-9,13l-7,9l-10,15l-11,15l-7,11l-6,8l-9,13l-13,19l-9,13l-13,18l-10,15l-8,11l-9,13l-7,10l-9,13l-8,11l-10,14l-21,30l-8,12l-6,8l-9,13l-7,10l-10,15l-6,8l-7,10l-12,17l-9,13l-7,10l-10,14l-6,9l-9,13l-12,17l-7,10l-9,13l-8,11l-21,30l-11,16l-9,13l-8,11l-13,19l-10,13l-9,13l-12,17l-5,7l1,5l7,11l13,18l8,11l7,10l12,17l8,12l8,11l8,12l10,14l8,11l9,13l14,20l9,13l6,9l8,11l10,14l11,16l6,8l9,13l13,19l10,14l7,10l11,16l9,13l10,14l12,17l8,12l12,17l8,11l8,12l9,12l11,16l7,10l9,13l8,12l9,12l7,11l10,14l7,10l11,16l12,17l8,11l8,12l12,17l8,12l11,16l5,6l1,4l-3,2l-404,0l-6-5l-7-11l-8-11l-7-10l-11-16l-9-12l-7-10l-8-12l-13-18l-14-20l-13-19l-8-11l-13-19l-12-18l-9-12l-6-9l-10-14l-9-13l-12-17l-7-10l-13-19l-13-18l-8-12l-7-9l0-2l-5,0l-8,10l-11,17l-6,8l-7,10l-18,26l-7,10l-8,11l-11,16l-8,11l-7,10l-10,15l-8,11l-10,15l-7,10l-12,17l-10,15l-13,18l-12,17l-11,16l-13,18l-11,16l-7,10l-12,17l-4,3l-823,0l-2-2l-1-78l0-395l3-5l7-7l5-4l7-8l4-4l2,0l2-4l14-14l1-2l2,0l2-4l7-6l7-8l23-23l6-7l7-6l7-8l3-3l2,0l2-4l25-25l6-7l-2-5l-18-18l-7-8l-33-33l0-2l-4-2l-24-24l-7-8L49,527l-1-2L48,53l2-3ZM138,137l-3,3l0,349l7,8l36,36l7,8l23,23l7,8l21,21l2,3l2,0l2,4l6,5l7,8l17,17l16,17l12,12l11,12l1,4l-8,10l-12,12l-5,6l-7,6l-7,8l-17,17l0,2l-3,1l-7,8l-11,11l-7,8l-12,12l-6,7l-34,34l-5,6l-35,35l-1,2l0,349l2,2l692,0l5-5l6-8l7-9l8-12l6-8l13-19l6-9l7-10l11-16l9-12l8-12l6-8l9-13l7-10l13-18l7-11l7-9l13-19l7-10l8-11l7-10l11-16l8-11l11-16l8-11l10-14l6-9l8-11l11-16l8-11l6-9l7-10l9-13l3-4l4,1l10,13l6,9l7,10l10,15l6,8l8,11l7,10l10,14l8,12l20,28l8,12l10,14l9,13l13,19l10,14l8,11l9,13l8,11l9,13l20,28l8,12l8,11l13,19l8,11l8,12l13,18l7,10l11,16l6,3l189,0l3-1l-1-7l-10-13l-9-14l-8-11l-13-19l-8-11l-7-10l-9-13l-11-16l-9-12l-7-11l-6-8l-9-13l-4-5l-9-14l-10-14l-28-40l-11-15l-7-11l-8-11l-8-12l-36-51l-7-11l-6-8l-8-11l-10-15l-11-15l-7-10l-11-16l-8-11l-8-12l-7-10l-10-14l-15-22l-7-10l-13-18l-7-11l-7-10l1-6l20-28l11-16l8-11l14-20l18-26l7-10l9-13l8-11l10-15l6-8l9-13l14-20l10-14l13-19l10-14l10-15l7-10l8-11l8-12l13-19l13-18l9-13l7-10l11-15l8-12l10-14l12-17l9-13l22-32l13-18l16-24l8-11l9-14l9-13l-2-4l-192,0l-6,5l-7,11l-8,11l-10,15l-7,10l-11,15l-7,11l-9,12l-6,9l-7,10l-9,13l-10,14l-12,17l-7,10l-6,8l-13,18l-8,12l-6,8l-14,20l-8,12l-10,14l-14,20l-13,18l-7,11l-6,8l-7,10l-9,13l-13,18l-9,13l-7,10l-8,11l-3,3l-4-1l-11-16l-10-14l-8-11l-7-10l-10-15l-6-8l-9-13l-7-10l-12-17l-10-14l-11-16l-13-19l-9-12l-9-13l-7-10l-8-11l-7-10l-4-6l-6-8l-8-12l-8-11l-10-15l-13-18l-10-15l-8-11l-12-17l-21-30l-8-11l-10-14l-4-2Z"/><path d="M260,251l447,0l5,3l8,11l9,13l24,34l7,10l8,12l-1,4l-422,1l0,187l3,3l345,0l3,3l0,283l-2,3l-348,1l-1,2l0,187l3,2l419,0l1,5l-14,20l-8,12l-9,12l-8,12l-9,13l-9,12l-5,2l-359,0l-89-1l-1-1l0-268l7-8l6-7l25-25l7-8l2,0l2-4l2,0l2-4l40-40l3-1l253-1l2-3l0-106l-1-3l-46-1l-166,0l-44-1l-8-7l-19-19l-5-6l-6-5l-7-8l-16-16l-7-8l-8-8l-7-8l-8-8l-3-5l-1-264Z"/><path d="M716,404l101,0l7,9l11,15l11,16l7,10l11,16l10,14l8,12l9,12l7,11l9,12l7,11l7,9l9,13l7,10l13,18l13,19l8,11l15,22l6,8l7,10l7,11l-1,5l-11,15l-7,11l-11,15l-10,14l-7,10l-13,19l-10,14l-12,17l-14,20l-8,12l-12,17l-8,11l-8,12l-10,14l-13,18l-13,19l-8,11l-11,15l-2,2l-100,0l-2-1l2-5l8-12l12-17l9-13l11-16l14-20l9-13l13-18l6-10l8-10l6-9l7-10l10-14l12-18l6-8l10-14l9-13l12-17l7-10l9-13l4-6l0-6l-14-20l-9-12l-7-10l-11-16l-35-50l-11-16l-10-15l-6-8l-9-13l-13-18l-11-16l-12-17l-9-13l-13-19l-7-10l-7-11Z"/></g><g fill="#32B9FF" transform="translate(-12 -12) scale(0.25)"><path d="M806,253l15,0l8,1l5,6l1,5l4,2l4,5l6,9l8,9l4,8l5,5l3,6l5,6l3,6l6,8l0,2l2,0l3,6l6,6l3,6l5,7l3,5l5,6l3,6l7,7l4,9l6,7l3,6l5,6l3,5l9,13l9,12l7,10l2,5l7,6l3,4l2,5l10,12l7,11l10,15l7,9l3,6l8,9l3,7l5,5l5,8l4,5l3,7l13,16l7,11l5,7l3,5l9,10l3,6l5,6l3,6l7,7l5,4l5-2l8-10l2,0l2-7l8-9l2,0l2-7l8-9l2,0l2-7l6-6l3-7l3-4l2,0l2-7l6-7l5-9l3-3l4-7l6-7l2,0l1-7l6-5l3-7l6-7l4-7l6-7l2,0l2-7l5-5l3-6l6-7l4-8l7-7l3-6l6-8l4-7l5-6l3-3l2-5l6-7l4-7l6-7l2,0l2-7l6-7l2-5l6-7l4-7l4-5l3-6l5-6l4-7l10-11l2,0l2-7l4-5l2,0l2-7l6-8l3-5l5-6l4-7l8-8l4-8l9-9l2-4l23,0l5,5l0,5l-8,11l-9,15l-6,8l-6,7l-6,11l-12,16l-2,1l-5,10l-6,5l-2,0l-2,6l-7,10l-3,6l-11,15l-4,7l-5,4l-5,10l-6,7l-8,13l-10,15l-6,7l-3,6l-6,7l-6,10l-5,6l-8,11l-6,10l-8,11l-5,8l-3,5l-6,5l-10,16l-9,11l-8,11l-5,7l-6,11l-4,5l-3,3l-6,9l-5,6l-7,13l-6,7l-6,10l-7,10l-5,6l-3,6l-5,6l-3,7l0,5l5,9l5,5l3,7l6,7l0,2l2,0l5,8l4,5l3,6l6,7l4,7l7,9l8,12l3,6l5,6l3,5l5,6l3,6l6,7l6,9l5,6l3,6l9,10l3,6l6,9l11,15l9,12l3,5l4,4l3,7l8,9l3,9l6,5l2,6l2,0l4,5l3,6l6,7l9,13l6,10l4,5l3,5l6,8l4,7l7,7l3,6l9,10l3,6l6,9l7,10l3,5l5,6l3,6l8,9l4,8l5,6l3,5l5,5l0,10l-3,3l-14,1l-10,0l-7-9l-2-1l-3-6l-9-10l-3-7l-6-6l0-2l-3-1l-3-6l-6-10l-7-9l-4-6l-8-11l-1-5l-4-2l-3-3l-3-7l-5-6l-3-6l-9-10l-5-10l-3-1l-3-6l-9-11l-2-5l-6-8l-3-5l-8-9l-3-6l-7-8l-2-5l-9-10l-3-6l-5-7l-3-5l-5-5l-3-7l-5-5l-2-6l-5-5l-4-8l-9-10l-3-6l-5-6l-2-5l-5-5l-5-6l-3-6l-5-8l-7-8l-3-7l-10-11l-3-6l-6-9l-4-5l0-2l-4-2l-3-3l-3-7l-6-8l-2-4l-10,0l-6,8l-3,1l-2,5l-10,15l-5,4l-9,16l-7,9l-6,11l-7,9l-6,9l-6,8l-7,8l-5,8l-12,15l-5,9l-9,14l-10,13l-6,9l-8,11l-7,9l-4,8l-6,7l-4,6l-8,11l-7,9l-4,4l-5,9l-5,7l-4,8l-8,9l-2,5l-5,6l-2,0l-2,6l-7,10l-3,6l-4,5l-3,3l-7,10l-3,6l-4,4l-4,8l-7,8l-7,11l-7,8l-4,6l-4,5l-3,6l-7,2l-12,1l-10,0l-4-3l1-5l4-9l8-9l2-5l6-7l2-5l6-6l3-6l5-7l3-6l5-6l6-9l6-7l3-6l5-5l3-7l8-9l3-6l6-6l3-6l9-10l3-7l5-5l3-7l8-8l3-7l3-5l6-8l5-6l2-5l6-7l4-7l6-7l2,0l2-7l5-5l4-9l8-7l3-7l4-5l2,0l2-7l6-7l3-6l5-6l3-6l5-5l5-10l3-1l1-3l3-3l2-5l6-6l4-8l7-7l3-7l4-5l2,0l2-6l7-9l3-3l3-6l5-5l5-10l3-1l2-4l5-8l5-6l0-8l-6-8l-3-6l-7-8l-3-3l-2-6l-5-6l-2-5l-5-5l-5-8l-9-12l-8-10l-3-7l-4-5l-3-6l-7-7l-5-9l-5-5l-3-6l-9-11l-3-6l-5-6l-3-6l-9-10l-1-5l-4-2l-3-4l-3-7l-5-5l-4-5l-3-6l-5-5l-3-7l-6-7l-3-6l-8-11l-5-7l-1-5l-2,0l-8-10l-2-5l-5-4l-4-7l-2-5l-6-5l-4-8l-6-7l-3-5l-8-9l-3-7l-5-5l-3-7l-5-5l-2-6l-5-5l-5-6l-3-6l-5-7l-3-5l-6-8l-8-10l-2-5l-6-8l-1-5l-2,0l-4-5l1-4l4-4Z"/></g></svg>		</a>
+
+		<a class="btn btn--primary btn--sm site-header__cta" href="https://discord.gg/REPLACE-WITH-INVITE" target="_blank" rel="noopener noreferrer" data-track="cta" data-track-id="header" data-track-location="header" data-track-destination="discord">
+			Join Discord		</a>
+
+	</div>
+</header>
+
+<main id="main" tabindex="-1">
+<section id="overview" class="hero" data-exo-scene="hero" aria-labelledby="hero-title">
+	<div class="hero__atmos" aria-hidden="true"></div>
+	<div class="container hero__inner">
+		<div class="hero__content">
+							<p class="eyebrow" data-intro>Warzone · Modern Warfare 4 · XIM MATRIX</p>
+			
+			<h1 id="hero-title" class="hero__title" data-intro><span class="accent">Call of Duty</span> scripts for your XIM MATRIX.</h1>
+
+							<p class="hero__lead" data-intro>EXO SCRIPTS for Call of Duty: Warzone and Modern Warfare 4, made to run on your XIM MATRIX. Get the scripts, updates and setup help in our Discord.</p>
+			
+			<div class="hero__ctas" data-intro>
+									<a class="btn btn--primary" href="https://discord.gg/REPLACE-WITH-INVITE" target="_blank" rel="noopener noreferrer" data-track="cta" data-track-id="hero_primary" data-track-location="hero" data-track-destination="discord">
+						Get the scripts<svg class="btn__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>					</a>
+													<a class="btn btn--ghost" href="#experience" data-track="cta" data-track-id="hero_secondary" data-track-location="hero" data-track-destination="experience">
+						Explore the experience<svg class="btn__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M8 2v11M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>					</a>
+							</div>
+		</div>
+
+					<p class="hero__tag mono" data-intro>Featured hardware — XIM MATRIX</p>
+			</div>
+
+	<a class="scroll-cue" href="#experience" aria-label="Scroll to the XIM MATRIX experience">
+		<span aria-hidden="true">Scroll</span>
+		<span class="scroll-cue__track" aria-hidden="true"></span>
+	</a>
+</section>
+<section id="experience" class="experience" data-exo-scene="intro" aria-label="The XIM MATRIX in detail">
+	<div class="experience__pin" data-exp-pin>
+		<ol class="experience__panels">
+							<li class="exp-panel exp-panel--intro" data-exp-panel="intro">
+					<span class="exp-panel__index mono" aria-hidden="true">01 / 03</span>
+					<h2 class="exp-panel__title">Hardware meets precision.</h2>
+											<p class="exp-panel__caption">Every EXO script is built to run on XIM MATRIX — the multi-input adapter for console and PC.</p>
+										<div class="exp-panel__still"><picture><source type="image/webp" srcset="/img/posters/intro.webp"><img src="/img/posters/intro.webp" width="1600" height="1000" alt="XIM MATRIX rotating into view on a dark stage" loading="lazy" decoding="async"></picture></div>
+				</li>
+							<li class="exp-panel exp-panel--detail" data-exp-panel="detail">
+					<span class="exp-panel__index mono" aria-hidden="true">02 / 03</span>
+					<h2 class="exp-panel__title">Built for your setup.</h2>
+											<p class="exp-panel__caption">Front-facing USB-A, USB-C and Ethernet, plus side USB for extra devices.</p>
+										<div class="exp-panel__still"><picture><source type="image/webp" srcset="/img/posters/detail.webp"><img src="/img/posters/detail.webp" width="1600" height="1000" alt="Close-up of the XIM MATRIX front ports: USB-A, USB-C and Ethernet" loading="lazy" decoding="async"></picture></div>
+				</li>
+							<li class="exp-panel exp-panel--performance" data-exp-panel="performance">
+					<span class="exp-panel__index mono" aria-hidden="true">03 / 03</span>
+					<h2 class="exp-panel__title">Your game. Your configuration.</h2>
+											<p class="exp-panel__caption">Scripts for Warzone and Modern Warfare 4, set up on your XIM MATRIX around the way you play.</p>
+										<div class="exp-panel__still"><picture><source type="image/webp" srcset="/img/posters/performance.webp"><img src="/img/posters/performance.webp" width="1600" height="1000" alt="XIM MATRIX from above with its crosshair light pipes lit" loading="lazy" decoding="async"></picture></div>
+				</li>
+					</ol>
+
+		<div class="exp-progress" aria-hidden="true">
+			<span>XIM MATRIX</span>
+			<span class="exp-progress__bar"><span class="exp-progress__fill"></span></span>
+		</div>
+	</div>
+
+		<div aria-hidden="true">
+		<span class="exo-anchor exo-anchor--up" data-exo-anchor="usbA" style="--lift:3"><span class="exo-anchor__line"></span><span class="exo-anchor__label">USB-A<span class="exo-anchor__extra"> · Port 3</span></span></span>
+		<span class="exo-anchor exo-anchor--up" data-exo-anchor="usbC" style="--lift:1"><span class="exo-anchor__line"></span><span class="exo-anchor__label">USB-C</span></span>
+		<span class="exo-anchor exo-anchor--up" data-exo-anchor="rj45" style="--lift:2"><span class="exo-anchor__line"></span><span class="exo-anchor__label">Ethernet</span></span>
+	</div>
+</section>
+<section id="scripts" class="scripts" data-exo-scene="exit" aria-labelledby="scripts-title">
+	<div class="container">
+		<header class="section-head scripts__head">
+							<p class="eyebrow" data-reveal>The scripts</p>
+						<h2 id="scripts-title" class="section-head__title" data-split>Scripts for <span class="accent">Warzone &amp; Modern Warfare 4.</span></h2>
+							<p class="section-head__lead" data-reveal>EXO SCRIPTS are built for Call of Duty and made to run on XIM MATRIX. Choose your game, get access through our Discord and stay up to date as the game changes.</p>
+					</header>
+
+					<ol class="scripts-list" data-script-stack>
+									<li class="script-stack" style="--i:0">
+					<div class="script-row" data-script-row>
+						<span class="script-row__num" aria-hidden="true">01</span>
+						<div class="script-row__body">
+															<p class="script-row__game">Call of Duty: Warzone</p>
+														<h3 class="script-row__title">Warzone scripts</h3>
+															<p class="script-row__text">Scripts for Call of Duty: Warzone, set up for XIM MATRIX. Full details, access and updates are in our Discord.</p>
+																						<a class="text-link script-row__cta" href="https://discord.gg/REPLACE-WITH-INVITE" target="_blank" rel="noopener noreferrer" data-track="cta" data-track-id="scripts_row_1" data-track-location="scripts" data-track-destination="discord">
+									Get Warzone scripts<svg class="btn__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>								</a>
+													</div>
+						<div class="script-row__visual" aria-hidden="true">
+							<svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
+	<rect class="ui-fill" x="60" y="34" width="360" height="202" rx="10"/>
+	<path class="ui-stroke" d="M60 66h360"/>
+	<circle class="ui-fill" cx="80" cy="50" r="4"/><circle class="ui-fill" cx="94" cy="50" r="4"/><circle class="ui-fill--blue" cx="108" cy="50" r="4"/>
+	<text class="ui-text" x="300" y="54">CONFIG</text>
+	<g>
+		<rect class="ui-fill" x="84" y="88" width="120" height="10" rx="5"/><rect class="ui-fill" x="342" y="84" width="54" height="18" rx="9"/><circle class="ui-fill" cx="352" cy="93" r="6"/>
+		<rect class="ui-fill" x="84" y="126" width="160" height="10" rx="5"/><rect class="ui-fill--blue" x="342" y="122" width="54" height="18" rx="9" opacity=".9"/><circle cx="386" cy="131" r="6" fill="#080A0E"/>
+		<rect class="ui-fill" x="84" y="164" width="96" height="10" rx="5"/><rect class="ui-fill" x="342" y="160" width="54" height="18" rx="9"/><circle class="ui-fill" cx="352" cy="169" r="6"/>
+		<path class="ui-stroke" d="M84 210h312"/><path class="ui-stroke ui-stroke--blue draw" pathLength="100" style="--len:100" d="M84 210h196"/><circle class="ui-fill--blue pop" cx="280" cy="210" r="7"/>
+	</g>
+</svg>
+						</div>
+					</div>
+					</li>
+									<li class="script-stack" style="--i:1">
+					<div class="script-row" data-script-row>
+						<span class="script-row__num" aria-hidden="true">02</span>
+						<div class="script-row__body">
+															<p class="script-row__game">Call of Duty: Modern Warfare 4</p>
+														<h3 class="script-row__title">Modern Warfare 4 scripts</h3>
+															<p class="script-row__text">Scripts for Call of Duty: Modern Warfare 4, set up for XIM MATRIX. Full details, access and updates are in our Discord.</p>
+																						<a class="text-link script-row__cta" href="https://discord.gg/REPLACE-WITH-INVITE" target="_blank" rel="noopener noreferrer" data-track="cta" data-track-id="scripts_row_2" data-track-location="scripts" data-track-destination="discord">
+									Get MW4 scripts<svg class="btn__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>								</a>
+													</div>
+						<div class="script-row__visual" aria-hidden="true">
+							<svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
+	<path class="ui-stroke" d="M80 220h330M80 220V40"/>
+	<path class="ui-stroke" stroke-dasharray="4 6" d="M80 220L400 50"/>
+	<path class="ui-stroke ui-stroke--blue draw" pathLength="100" style="--len:100" d="M80 220C170 214 220 150 260 118S350 56 400 50"/>
+	<path class="ui-stroke" d="M260 118l-46 22M260 118l46-22"/>
+	<rect class="ui-fill pop" x="208" y="134" width="12" height="12" rx="2"/><rect class="ui-fill pop" x="300" y="90" width="12" height="12" rx="2"/>
+	<circle class="ui-fill--blue pop" cx="260" cy="118" r="7"/>
+	<text class="ui-text" x="84" y="244">IN</text><text class="ui-text" x="46" y="46">OUT</text>
+</svg>
+						</div>
+					</div>
+					</li>
+									<li class="script-stack" style="--i:2">
+					<div class="script-row" data-script-row>
+						<span class="script-row__num" aria-hidden="true">03</span>
+						<div class="script-row__body">
+															<p class="script-row__game">EXO community</p>
+														<h3 class="script-row__title">Updates &amp; support</h3>
+															<p class="script-row__text">Get notified when scripts are updated and get help setting up through our Discord community.</p>
+																						<a class="text-link script-row__cta" href="https://discord.gg/REPLACE-WITH-INVITE" target="_blank" rel="noopener noreferrer" data-track="cta" data-track-id="scripts_row_3" data-track-location="scripts" data-track-destination="discord">
+									Join the Discord<svg class="btn__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>								</a>
+													</div>
+						<div class="script-row__visual" aria-hidden="true">
+							<svg viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice">
+	<circle class="ui-fill" cx="104" cy="74" r="16"/><rect class="ui-fill" x="132" y="56" width="190" height="38" rx="12"/>
+	<circle class="ui-fill" cx="376" cy="136" r="16"/><rect class="ui-fill" x="152" y="118" width="196" height="38" rx="12" style="stroke:#32B9FF"/>
+	<circle class="ui-fill" cx="104" cy="200" r="16"/><rect class="ui-fill" x="132" y="182" width="96" height="38" rx="12"/>
+	<circle class="ui-fill--blue pop" cx="160" cy="201" r="4"/><circle class="ui-fill--blue pop" cx="180" cy="201" r="4" opacity=".7"/><circle class="ui-fill--blue pop" cx="200" cy="201" r="4" opacity=".4"/>
+	<path class="ui-stroke" d="M150 75h120M172 137h140"/>
+</svg>
+						</div>
+					</div>
+					</li>
+							</ol>
+		
+					<div class="script-steps" data-reveal>
+									<h3 class="script-steps__title">How to get them</h3>
+								<ol class="script-steps__list">
+											<li class="script-step">
+							<span class="script-step__num" aria-hidden="true">01</span>
+							<p class="script-step__title">Join the Discord</p>
+															<p class="script-step__text">Every EXO script lives in our Discord server.</p>
+													</li>
+											<li class="script-step">
+							<span class="script-step__num" aria-hidden="true">02</span>
+							<p class="script-step__title">Pick your game</p>
+															<p class="script-step__text">Choose the Warzone or Modern Warfare 4 scripts.</p>
+													</li>
+											<li class="script-step">
+							<span class="script-step__num" aria-hidden="true">03</span>
+							<p class="script-step__title">Set up your XIM MATRIX</p>
+															<p class="script-step__text">Get set up with help from the EXO community.</p>
+													</li>
+									</ol>
+				<a class="btn btn--primary" href="https://discord.gg/REPLACE-WITH-INVITE" target="_blank" rel="noopener noreferrer" data-track="cta" data-track-id="scripts_steps" data-track-location="scripts" data-track-destination="discord">
+					Join Discord<svg class="btn__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>				</a>
+			</div>
+			</div>
+</section>
+<section id="features" class="features" aria-labelledby="features-title">
+	<div class="container features__head">
+		<div class="features__intro">
+							<p class="eyebrow" data-reveal>The hardware</p>
+						<h2 id="features-title" class="features__title" data-split>Built around XIM MATRIX.</h2>
+							<p class="features__lead" data-reveal>Every EXO script is made for XIM MATRIX — the multi-input adapter for PlayStation 5, Xbox Series X|S, PC and more.</p>
+					</div>
+		<div class="features__controls" data-reveal>
+			<button class="slider-btn" type="button" data-slider-prev aria-controls="features-track" aria-label="Previous">
+				<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M14 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+			</button>
+			<button class="slider-btn" type="button" data-slider-next aria-controls="features-track" aria-label="Next">
+				<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+			</button>
+		</div>
+	</div>
+
+	<div class="features__slider" data-slider>
+		<div id="features-track" class="features__track" data-slider-track tabindex="0" role="region" aria-roledescription="carousel" aria-label="XIM MATRIX features">
+			<div class="slide features__media">
+				<div class="features__still">
+					<picture><source type="image/webp" srcset="/img/posters/feature-top.webp"><img src="/img/posters/feature-top.webp" width="1600" height="1100" alt="XIM MATRIX seen from above, crosshair light pipes glowing" loading="lazy" decoding="async"></picture>				</div>
+									<p class="features__disclaimer">XIM MATRIX is designed and made by XIM. EXO SCRIPTS is an independent brand.</p>
+							</div>
+
+							<article class="slide feature" data-feature aria-labelledby="feature-0" aria-roledescription="slide" aria-label="1 / 6">
+					<div class="feature__head">
+						<span class="feature__num" aria-hidden="true">01</span>
+													<span class="feature__kicker">Precision aim</span>
+											</div>
+					<div class="feature__diagram" aria-hidden="true">
+						<svg viewBox="0 0 400 300">
+	<rect class="ui-fill" x="40" y="110" width="56" height="80" rx="28"/><path class="ui-stroke" d="M68 110v26"/>
+	<path class="ui-stroke" stroke-dasharray="3 6" d="M110 150h40"/>
+	<path class="ui-stroke draw" pathLength="100" style="--len:100" d="M150 150c30-60 60 60 90 0s30-20 40 0"/>
+	<path class="ui-stroke ui-stroke--blue draw" pathLength="100" style="--len:100" d="M150 150h130"/>
+	<circle class="ui-stroke" cx="320" cy="150" r="38"/><circle class="ui-stroke" cx="320" cy="150" r="20"/>
+	<path class="ui-stroke ui-stroke--blue" d="M320 102v26M320 172v26M272 150h26M342 150h26"/>
+	<circle class="ui-fill--blue pop" cx="320" cy="150" r="5"/>
+	<text class="ui-text" x="44" y="222">INPUT</text><text class="ui-text" x="294" y="222">AIM</text>
+</svg>
+					</div>
+					<div>
+						<h3 id="feature-0" class="feature__title">Smart Translator</h3>
+													<p class="feature__text">XIM’s aim translation system, designed to deliver consistent precision from mouse to console.</p>
+											</div>
+				</article>
+							<article class="slide feature" data-feature aria-labelledby="feature-1" aria-roledescription="slide" aria-label="2 / 6">
+					<div class="feature__head">
+						<span class="feature__num" aria-hidden="true">02</span>
+													<span class="feature__kicker">Macro engine</span>
+											</div>
+					<div class="feature__diagram" aria-hidden="true">
+						<svg viewBox="0 0 400 300">
+	<path class="ui-stroke" d="M40 100h320M40 150h320M40 200h320"/>
+	<rect class="ui-fill pop" x="56" y="88" width="70" height="24" rx="5"/><rect class="ui-fill pop" x="150" y="88" width="40" height="24" rx="5"/>
+	<rect class="ui-fill pop" x="96" y="138" width="110" height="24" rx="5" style="stroke:#32B9FF"/><rect class="ui-fill pop" x="230" y="138" width="60" height="24" rx="5"/>
+	<rect class="ui-fill pop" x="180" y="188" width="90" height="24" rx="5"/>
+	<path class="ui-stroke ui-stroke--blue draw" pathLength="100" style="--len:100" d="M218 64v172"/><path class="ui-fill--blue" d="M211 58h14l-7 9z"/>
+	<text class="ui-text" x="40" y="258">SEQUENCE</text>
+</svg>
+					</div>
+					<div>
+						<h3 id="feature-1" class="feature__title">Smart Actions</h3>
+													<p class="feature__text">An advanced macro engine for building your own actions and shaping how your inputs behave.</p>
+											</div>
+				</article>
+							<article class="slide feature" data-feature aria-labelledby="feature-2" aria-roledescription="slide" aria-label="3 / 6">
+					<div class="feature__head">
+						<span class="feature__num" aria-hidden="true">03</span>
+													<span class="feature__kicker">Response</span>
+											</div>
+					<div class="feature__diagram" aria-hidden="true">
+						<svg viewBox="0 0 400 300">
+	<path class="ui-stroke" d="M60 240h290M60 240V50"/>
+	<path class="ui-stroke" d="M60 190h290M60 140h290M60 90h290" opacity=".5"/>
+	<path class="ui-stroke ui-stroke--blue draw" pathLength="100" style="--len:100" d="M60 240C130 236 170 200 210 150S300 70 350 60"/>
+	<circle class="ui-fill pop" cx="135" cy="222" r="6" style="stroke:#32B9FF"/><circle class="ui-fill pop" cx="210" cy="150" r="6" style="stroke:#32B9FF"/><circle class="ui-fill pop" cx="290" cy="82" r="6" style="stroke:#32B9FF"/>
+	<text class="ui-text" x="64" y="266">INPUT</text><text class="ui-text" x="20" y="44">RESPONSE</text>
+</svg>
+					</div>
+					<div>
+						<h3 id="feature-2" class="feature__title">True Aim Curves</h3>
+													<p class="feature__text">Aim curves that respond exactly as they are designed to — what you set is what you feel.</p>
+											</div>
+				</article>
+							<article class="slide feature" data-feature aria-labelledby="feature-3" aria-roledescription="slide" aria-label="4 / 6">
+					<div class="feature__head">
+						<span class="feature__num" aria-hidden="true">04</span>
+													<span class="feature__kicker">Device freedom</span>
+											</div>
+					<div class="feature__diagram" aria-hidden="true">
+						<svg viewBox="0 0 400 300">
+	<rect class="ui-fill" x="168" y="118" width="64" height="64" rx="14" style="stroke:#32B9FF"/>
+	<path class="ui-stroke ui-stroke--blue" d="M200 128v14M200 158v14M178 150h14M208 150h14"/>
+	<g>
+		<path class="ui-stroke draw" pathLength="100" style="--len:100" d="M96 76L168 124"/><path class="ui-stroke draw" pathLength="100" style="--len:100" d="M304 76L232 124"/>
+		<path class="ui-stroke draw" pathLength="100" style="--len:100" d="M96 224L168 176"/><path class="ui-stroke draw" pathLength="100" style="--len:100" d="M304 224L232 176"/>
+	</g>
+	<rect class="ui-fill pop" x="62" y="44" width="34" height="50" rx="17"/>
+	<rect class="ui-fill pop" x="296" y="54" width="70" height="38" rx="6"/><path class="ui-stroke" d="M306 66h50M306 78h50"/>
+	<path class="ui-fill pop" d="M60 214c0-14 10-22 24-22h32c14 0 24 8 24 22 0 12-8 20-16 20-6 0-10-6-16-6h-16c-6 0-10 6-16 6-8 0-16-8-16-20z"/>
+	<rect class="ui-fill pop" x="300" y="208" width="60" height="34" rx="10"/><circle class="ui-fill--blue" cx="342" cy="225" r="4"/>
+	<text class="ui-text" x="150" y="276">ANY COMBINATION</text>
+</svg>
+					</div>
+					<div>
+						<h3 id="feature-3" class="feature__title">Multi-input support</h3>
+													<p class="feature__text">Mice, keyboards, gyro controllers and cross-console controllers, in any combination — with wireless support for gyro and cross-console pads.</p>
+											</div>
+				</article>
+							<article class="slide feature" data-feature aria-labelledby="feature-4" aria-roledescription="slide" aria-label="5 / 6">
+					<div class="feature__head">
+						<span class="feature__num" aria-hidden="true">05</span>
+													<span class="feature__kicker">Companion app</span>
+											</div>
+					<div class="feature__diagram" aria-hidden="true">
+						<svg viewBox="0 0 400 300">
+	<rect class="ui-fill" x="70" y="40" width="110" height="220" rx="18"/><rect class="ui-fill" x="108" y="50" width="34" height="6" rx="3"/>
+	<path class="ui-stroke" d="M90 100h70M90 140h70M90 180h70"/>
+	<path class="ui-stroke ui-stroke--blue draw" pathLength="100" style="--len:100" d="M90 100h44"/><circle class="ui-fill--blue pop" cx="134" cy="100" r="6"/>
+	<circle class="ui-fill pop" cx="112" cy="140" r="6"/><circle class="ui-fill pop" cx="146" cy="180" r="6"/>
+	<path class="ui-stroke ui-stroke--blue draw" pathLength="100" style="--len:100" d="M206 128c10 12 10 32 0 44M222 116c18 20 18 48 0 68"/>
+	<rect class="ui-fill" x="262" y="118" width="64" height="64" rx="14"/><path class="ui-stroke" d="M294 128v14M294 158v14M272 150h14M302 150h14"/>
+	<text class="ui-text" x="70" y="286">REAL-TIME</text>
+</svg>
+					</div>
+					<div>
+						<h3 id="feature-4" class="feature__title">XIM MATRIX Manager</h3>
+													<p class="feature__text">Configure your devices in real time from the Manager app on iOS, Android and PC.</p>
+											</div>
+				</article>
+							<article class="slide feature" data-feature aria-labelledby="feature-5" aria-roledescription="slide" aria-label="6 / 6">
+					<div class="feature__head">
+						<span class="feature__num" aria-hidden="true">06</span>
+													<span class="feature__kicker">Updates</span>
+											</div>
+					<div class="feature__diagram" aria-hidden="true">
+						<svg viewBox="0 0 400 300">
+	<rect class="ui-fill" x="150" y="60" width="100" height="100" rx="18"/><path class="ui-stroke" d="M200 76v20M200 124v20M166 110h20M214 110h20"/>
+	<path class="ui-stroke" d="M120 82h30M120 110h30M120 138h30M250 82h30M250 110h30M250 138h30" opacity=".6"/>
+	<rect class="ui-fill" x="80" y="200" width="240" height="10" rx="5"/>
+	<path class="ui-stroke ui-stroke--blue draw" pathLength="100" style="--len:100" stroke-width="10" stroke-linecap="round" d="M85 205h190"/>
+	<text class="ui-text" x="80" y="240">UPDATE</text><text class="ui-text pop" x="282" y="240">USB</text>
+</svg>
+					</div>
+					<div>
+						<h3 id="feature-5" class="feature__title">Firmware upgradable</h3>
+													<p class="feature__text">Firmware updates over a wired USB connection to a PC or Mac keep the hardware current.</p>
+											</div>
+				</article>
+					</div>
+
+		<div class="container">
+			<div class="features__progress" aria-hidden="true"><span></span></div>
+		</div>
+	</div>
+</section>
+<section id="community" class="community" aria-labelledby="community-title">
+	<div class="community__glow" aria-hidden="true"></div>
+	<div class="community__rings" aria-hidden="true">
+		<span style="--r:360"></span><span style="--r:620"></span><span style="--r:900"></span>
+	</div>
+			<ul class="community__chips" aria-hidden="true" data-parallax-chips>
+							<li class="chip">Warzone</li>
+							<li class="chip">MW4</li>
+							<li class="chip">Updates</li>
+							<li class="chip">Support</li>
+					</ul>
+	
+	<div class="container community__inner">
+		<div class="community__mark" data-reveal aria-hidden="true"><svg class="community__mark-svg" viewBox="0 0 425 313" aria-hidden="true" focusable="false"><g fill="#E9EDF2" transform="translate(-12 -12) scale(0.25)"><path d="M839,49l34,0l6,4l13,19l10,14l7,10l12,17l9,13l21,30l10,14l9,13l7,10l24,34l13,19l7,10l9,13l21,30l8,11l8,12l10,14l9,12l8,12l11,16l5,0l2-5l8-11l13-18l8-12l6-8l11-16l10-14l24-34l9-13l8-12l10-14l10-15l7-10l12-16l9-14l6-8l7-10l9-13l13-18l7-11l8-11l13-18l7-11l10-13l2-1l40-1l367,0l2,4l-11,15l-7,11l-9,13l-7,9l-10,15l-11,15l-7,11l-6,8l-9,13l-13,19l-9,13l-13,18l-10,15l-8,11l-9,13l-7,10l-9,13l-8,11l-10,14l-21,30l-8,12l-6,8l-9,13l-7,10l-10,15l-6,8l-7,10l-12,17l-9,13l-7,10l-10,14l-6,9l-9,13l-12,17l-7,10l-9,13l-8,11l-21,30l-11,16l-9,13l-8,11l-13,19l-10,13l-9,13l-12,17l-5,7l1,5l7,11l13,18l8,11l7,10l12,17l8,12l8,11l8,12l10,14l8,11l9,13l14,20l9,13l6,9l8,11l10,14l11,16l6,8l9,13l13,19l10,14l7,10l11,16l9,13l10,14l12,17l8,12l12,17l8,11l8,12l9,12l11,16l7,10l9,13l8,12l9,12l7,11l10,14l7,10l11,16l12,17l8,11l8,12l12,17l8,12l11,16l5,6l1,4l-3,2l-404,0l-6-5l-7-11l-8-11l-7-10l-11-16l-9-12l-7-10l-8-12l-13-18l-14-20l-13-19l-8-11l-13-19l-12-18l-9-12l-6-9l-10-14l-9-13l-12-17l-7-10l-13-19l-13-18l-8-12l-7-9l0-2l-5,0l-8,10l-11,17l-6,8l-7,10l-18,26l-7,10l-8,11l-11,16l-8,11l-7,10l-10,15l-8,11l-10,15l-7,10l-12,17l-10,15l-13,18l-12,17l-11,16l-13,18l-11,16l-7,10l-12,17l-4,3l-823,0l-2-2l-1-78l0-395l3-5l7-7l5-4l7-8l4-4l2,0l2-4l14-14l1-2l2,0l2-4l7-6l7-8l23-23l6-7l7-6l7-8l3-3l2,0l2-4l25-25l6-7l-2-5l-18-18l-7-8l-33-33l0-2l-4-2l-24-24l-7-8L49,527l-1-2L48,53l2-3ZM138,137l-3,3l0,349l7,8l36,36l7,8l23,23l7,8l21,21l2,3l2,0l2,4l6,5l7,8l17,17l16,17l12,12l11,12l1,4l-8,10l-12,12l-5,6l-7,6l-7,8l-17,17l0,2l-3,1l-7,8l-11,11l-7,8l-12,12l-6,7l-34,34l-5,6l-35,35l-1,2l0,349l2,2l692,0l5-5l6-8l7-9l8-12l6-8l13-19l6-9l7-10l11-16l9-12l8-12l6-8l9-13l7-10l13-18l7-11l7-9l13-19l7-10l8-11l7-10l11-16l8-11l11-16l8-11l10-14l6-9l8-11l11-16l8-11l6-9l7-10l9-13l3-4l4,1l10,13l6,9l7,10l10,15l6,8l8,11l7,10l10,14l8,12l20,28l8,12l10,14l9,13l13,19l10,14l8,11l9,13l8,11l9,13l20,28l8,12l8,11l13,19l8,11l8,12l13,18l7,10l11,16l6,3l189,0l3-1l-1-7l-10-13l-9-14l-8-11l-13-19l-8-11l-7-10l-9-13l-11-16l-9-12l-7-11l-6-8l-9-13l-4-5l-9-14l-10-14l-28-40l-11-15l-7-11l-8-11l-8-12l-36-51l-7-11l-6-8l-8-11l-10-15l-11-15l-7-10l-11-16l-8-11l-8-12l-7-10l-10-14l-15-22l-7-10l-13-18l-7-11l-7-10l1-6l20-28l11-16l8-11l14-20l18-26l7-10l9-13l8-11l10-15l6-8l9-13l14-20l10-14l13-19l10-14l10-15l7-10l8-11l8-12l13-19l13-18l9-13l7-10l11-15l8-12l10-14l12-17l9-13l22-32l13-18l16-24l8-11l9-14l9-13l-2-4l-192,0l-6,5l-7,11l-8,11l-10,15l-7,10l-11,15l-7,11l-9,12l-6,9l-7,10l-9,13l-10,14l-12,17l-7,10l-6,8l-13,18l-8,12l-6,8l-14,20l-8,12l-10,14l-14,20l-13,18l-7,11l-6,8l-7,10l-9,13l-13,18l-9,13l-7,10l-8,11l-3,3l-4-1l-11-16l-10-14l-8-11l-7-10l-10-15l-6-8l-9-13l-7-10l-12-17l-10-14l-11-16l-13-19l-9-12l-9-13l-7-10l-8-11l-7-10l-4-6l-6-8l-8-12l-8-11l-10-15l-13-18l-10-15l-8-11l-12-17l-21-30l-8-11l-10-14l-4-2Z"/><path d="M260,251l447,0l5,3l8,11l9,13l24,34l7,10l8,12l-1,4l-422,1l0,187l3,3l345,0l3,3l0,283l-2,3l-348,1l-1,2l0,187l3,2l419,0l1,5l-14,20l-8,12l-9,12l-8,12l-9,13l-9,12l-5,2l-359,0l-89-1l-1-1l0-268l7-8l6-7l25-25l7-8l2,0l2-4l2,0l2-4l40-40l3-1l253-1l2-3l0-106l-1-3l-46-1l-166,0l-44-1l-8-7l-19-19l-5-6l-6-5l-7-8l-16-16l-7-8l-8-8l-7-8l-8-8l-3-5l-1-264Z"/><path d="M716,404l101,0l7,9l11,15l11,16l7,10l11,16l10,14l8,12l9,12l7,11l9,12l7,11l7,9l9,13l7,10l13,18l13,19l8,11l15,22l6,8l7,10l7,11l-1,5l-11,15l-7,11l-11,15l-10,14l-7,10l-13,19l-10,14l-12,17l-14,20l-8,12l-12,17l-8,11l-8,12l-10,14l-13,18l-13,19l-8,11l-11,15l-2,2l-100,0l-2-1l2-5l8-12l12-17l9-13l11-16l14-20l9-13l13-18l6-10l8-10l6-9l7-10l10-14l12-18l6-8l10-14l9-13l12-17l7-10l9-13l4-6l0-6l-14-20l-9-12l-7-10l-11-16l-35-50l-11-16l-10-15l-6-8l-9-13l-13-18l-11-16l-12-17l-9-13l-13-19l-7-10l-7-11Z"/></g><g fill="#32B9FF" transform="translate(-12 -12) scale(0.25)"><path d="M806,253l15,0l8,1l5,6l1,5l4,2l4,5l6,9l8,9l4,8l5,5l3,6l5,6l3,6l6,8l0,2l2,0l3,6l6,6l3,6l5,7l3,5l5,6l3,6l7,7l4,9l6,7l3,6l5,6l3,5l9,13l9,12l7,10l2,5l7,6l3,4l2,5l10,12l7,11l10,15l7,9l3,6l8,9l3,7l5,5l5,8l4,5l3,7l13,16l7,11l5,7l3,5l9,10l3,6l5,6l3,6l7,7l5,4l5-2l8-10l2,0l2-7l8-9l2,0l2-7l8-9l2,0l2-7l6-6l3-7l3-4l2,0l2-7l6-7l5-9l3-3l4-7l6-7l2,0l1-7l6-5l3-7l6-7l4-7l6-7l2,0l2-7l5-5l3-6l6-7l4-8l7-7l3-6l6-8l4-7l5-6l3-3l2-5l6-7l4-7l6-7l2,0l2-7l6-7l2-5l6-7l4-7l4-5l3-6l5-6l4-7l10-11l2,0l2-7l4-5l2,0l2-7l6-8l3-5l5-6l4-7l8-8l4-8l9-9l2-4l23,0l5,5l0,5l-8,11l-9,15l-6,8l-6,7l-6,11l-12,16l-2,1l-5,10l-6,5l-2,0l-2,6l-7,10l-3,6l-11,15l-4,7l-5,4l-5,10l-6,7l-8,13l-10,15l-6,7l-3,6l-6,7l-6,10l-5,6l-8,11l-6,10l-8,11l-5,8l-3,5l-6,5l-10,16l-9,11l-8,11l-5,7l-6,11l-4,5l-3,3l-6,9l-5,6l-7,13l-6,7l-6,10l-7,10l-5,6l-3,6l-5,6l-3,7l0,5l5,9l5,5l3,7l6,7l0,2l2,0l5,8l4,5l3,6l6,7l4,7l7,9l8,12l3,6l5,6l3,5l5,6l3,6l6,7l6,9l5,6l3,6l9,10l3,6l6,9l11,15l9,12l3,5l4,4l3,7l8,9l3,9l6,5l2,6l2,0l4,5l3,6l6,7l9,13l6,10l4,5l3,5l6,8l4,7l7,7l3,6l9,10l3,6l6,9l7,10l3,5l5,6l3,6l8,9l4,8l5,6l3,5l5,5l0,10l-3,3l-14,1l-10,0l-7-9l-2-1l-3-6l-9-10l-3-7l-6-6l0-2l-3-1l-3-6l-6-10l-7-9l-4-6l-8-11l-1-5l-4-2l-3-3l-3-7l-5-6l-3-6l-9-10l-5-10l-3-1l-3-6l-9-11l-2-5l-6-8l-3-5l-8-9l-3-6l-7-8l-2-5l-9-10l-3-6l-5-7l-3-5l-5-5l-3-7l-5-5l-2-6l-5-5l-4-8l-9-10l-3-6l-5-6l-2-5l-5-5l-5-6l-3-6l-5-8l-7-8l-3-7l-10-11l-3-6l-6-9l-4-5l0-2l-4-2l-3-3l-3-7l-6-8l-2-4l-10,0l-6,8l-3,1l-2,5l-10,15l-5,4l-9,16l-7,9l-6,11l-7,9l-6,9l-6,8l-7,8l-5,8l-12,15l-5,9l-9,14l-10,13l-6,9l-8,11l-7,9l-4,8l-6,7l-4,6l-8,11l-7,9l-4,4l-5,9l-5,7l-4,8l-8,9l-2,5l-5,6l-2,0l-2,6l-7,10l-3,6l-4,5l-3,3l-7,10l-3,6l-4,4l-4,8l-7,8l-7,11l-7,8l-4,6l-4,5l-3,6l-7,2l-12,1l-10,0l-4-3l1-5l4-9l8-9l2-5l6-7l2-5l6-6l3-6l5-7l3-6l5-6l6-9l6-7l3-6l5-5l3-7l8-9l3-6l6-6l3-6l9-10l3-7l5-5l3-7l8-8l3-7l3-5l6-8l5-6l2-5l6-7l4-7l6-7l2,0l2-7l5-5l4-9l8-7l3-7l4-5l2,0l2-7l6-7l3-6l5-6l3-6l5-5l5-10l3-1l1-3l3-3l2-5l6-6l4-8l7-7l3-7l4-5l2,0l2-6l7-9l3-3l3-6l5-5l5-10l3-1l2-4l5-8l5-6l0-8l-6-8l-3-6l-7-8l-3-3l-2-6l-5-6l-2-5l-5-5l-5-8l-9-12l-8-10l-3-7l-4-5l-3-6l-7-7l-5-9l-5-5l-3-6l-9-11l-3-6l-5-6l-3-6l-9-10l-1-5l-4-2l-3-4l-3-7l-5-5l-4-5l-3-6l-5-5l-3-7l-6-7l-3-6l-8-11l-5-7l-1-5l-2,0l-8-10l-2-5l-5-4l-4-7l-2-5l-6-5l-4-8l-6-7l-3-5l-8-9l-3-7l-5-5l-3-7l-5-5l-2-6l-5-5l-5-6l-3-6l-5-7l-3-5l-6-8l-8-10l-2-5l-6-8l-1-5l-2,0l-4-5l1-4l4-4Z"/></g></svg></div>
+		<h2 id="community-title" class="community__title" data-split>Your next level starts here.</h2>
+					<p class="community__text" data-reveal>Join the EXO SCRIPTS Discord to get our Warzone and Modern Warfare 4 scripts, script updates and setup help.</p>
+				<a class="btn btn--primary btn--xl" data-reveal href="https://discord.gg/REPLACE-WITH-INVITE" target="_blank" rel="noopener noreferrer" data-track="cta" data-track-id="community_primary" data-track-location="community" data-track-destination="discord">
+			Join the EXO community<svg class="btn__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>		</a>
+	</div>
+</section>
+<section class="final" aria-labelledby="final-title">
+	<div class="container final__inner">
+		<h2 id="final-title" class="final__title" data-split>Ready to elevate your game?</h2>
+		<div class="final__row">
+							<p class="final__text" data-reveal>Get EXO SCRIPTS for Warzone and Modern Warfare 4 on our Discord.</p>
+						<a class="btn btn--primary btn--xl" data-reveal href="https://discord.gg/REPLACE-WITH-INVITE" target="_blank" rel="noopener noreferrer" data-track="cta" data-track-id="final_primary" data-track-location="final_cta" data-track-destination="discord">
+				Get the scripts<svg class="btn__icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M3 3.5h10v7.5H8.5L5.5 13.5V11H3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="6.2" cy="7.2" r="0.9" fill="currentColor"/><circle cx="9.8" cy="7.2" r="0.9" fill="currentColor"/></svg>			</a>
+		</div>
+	</div>
+</section>
+</main>
+<footer class="site-footer site-footer--3d" data-exo-scene="footer">
+			<div class="site-footer__atmos" aria-hidden="true"></div>
+	
+	<div class="site-footer__space" aria-hidden="true">
+		<div class="site-footer__still"><picture><source type="image/webp" srcset="/img/posters/footer.webp"><img src="/img/posters/footer.webp" width="1600" height="1000" alt="" loading="lazy" decoding="async"></picture></div>
+	</div>
+
+	<div class="site-footer__bar" data-footer-bar>
+		<div class="container site-footer__main">
+			<div class="site-footer__brand">
+				<a class="site-footer__logo" href="/" aria-label="EXO SCRIPTS — home">
+					<img src="/img/logo/exo-lockup-h.svg" width="1515" height="313" alt="" loading="lazy" decoding="async">				</a>
+				<p class="site-footer__tagline">
+					Warzone &amp; MW4 scripts for<span class="site-footer__dot" aria-hidden="true"></span>XIM MATRIX				</p>
+			</div>
+
+			<nav class="site-footer__cols" aria-label="Footer">
+				<div class="site-footer__col">
+					<p class="site-footer__label">Explore</p>
+					<ul>
+						<li><a href="#overview">Overview</a></li>
+						<li><a href="#experience">Experience</a></li>
+						<li><a href="#scripts">Scripts</a></li>
+						<li><a href="#features">Features</a></li>
+					</ul>
+				</div>
+				<div class="site-footer__col">
+					<p class="site-footer__label">Community</p>
+					<ul>
+						<li><a href="https://discord.gg/REPLACE-WITH-INVITE" target="_blank" rel="noopener noreferrer" data-track="cta" data-track-id="footer_discord" data-track-location="footer" data-track-destination="discord">Discord</a></li>
+					</ul>
+				</div>
+				<div class="site-footer__col">
+					<p class="site-footer__label">Legal</p>
+					<ul>
+						<li><a href="/privacy-policy/">Privacy Policy</a></li>
+						<li><a href="/terms-and-conditions/">Terms &amp; Conditions</a></li>
+						<li><button type="button" class="site-footer__linkbtn" data-cookie-settings>Cookie settings</button></li>
+					</ul>
+				</div>
+			</nav>
+		</div>
+
+		<div class="container site-footer__bottom">
+			<div class="site-footer__glyphs" aria-hidden="true">
+				<svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="7"/><path d="M10 1v5M10 14v5M1 10h5M14 10h5"/></svg>
+				<svg viewBox="0 0 20 20"><rect x="3" y="6" width="14" height="8" rx="1.5"/><path d="M6 9h8"/></svg>
+				<svg viewBox="0 0 20 20"><path d="M2 17C7 17 9 3 18 3"/><path d="M2 17h16M2 3v14"/></svg>
+				<svg viewBox="0 0 20 20"><rect x="3" y="3" width="14" height="14" rx="4"/><path d="M7 7l6 6M13 7l-6 6"/></svg>
+			</div>
+							<p class="site-footer__legal">Call of Duty, Warzone and Modern Warfare are trademarks of Activision Publishing, Inc. XIM and XIM MATRIX are trademarks of their respective owner. EXO SCRIPTS is an independent brand, not affiliated with or endorsed by Activision or XIM.</p>
+						<p class="site-footer__copy">&copy; 2026 EXO SCRIPTS</p>
+		</div>
+	</div>
+</footer>
+</body>
+</html>
