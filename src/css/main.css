@@ -1820,7 +1820,6 @@
 
 /* Eyebrows, sub-headings and index labels share the body copy size. */
 @layer utilities {
-  .eyebrow,
   .mono,
   .script-row__game,
   .script-row__num,
@@ -1836,6 +1835,14 @@
 @layer utilities {
   .site-footer p,
   .legal-footer p {
+    font-size: 12px;
+  }
+}
+
+/* Eyebrow lines are fixed at 12px. */
+@layer utilities {
+  p.eyebrow,
+  .eyebrow {
     font-size: 12px;
   }
 }
