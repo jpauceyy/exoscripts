@@ -1816,3 +1816,17 @@
     font-size: var(--step-0);
   }
 }
+
+/* Eyebrows, sub-headings and index labels share the body copy size. */
+@layer utilities {
+  .eyebrow,
+  .mono,
+  .script-row__game,
+  .script-row__num,
+  .script-step__num,
+  .feature__kicker,
+  .feature__num,
+  .exp-panel__index {
+    font-size: var(--step-0);
+  }
+}
