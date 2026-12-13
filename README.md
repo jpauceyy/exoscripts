@@ -17,7 +17,5 @@ npm run preview
 - `public/` — images, fonts, `robots.txt`, `sitemap.xml`
 
 ## Before launch
-1. Replace `https://discord.gg/Drrt36VhT` in `index.html` with the real invite.
-2. Replace `https://exoscripts.com` (canonicals, OG, JSON-LD, sitemap, robots) if the domain differs.
-3. Fill the highlighted `[placeholders]` in the Privacy Policy and Terms (business name, address, email, refund policy).
-4. Have the legal text reviewed — it is a template, not legal advice.
+1. Replace `https://exoscripts.com` (canonicals, OG, JSON-LD, sitemap, robots) if the domain differs.
+3. Have the legal text reviewed — it is a template, not legal advice.
