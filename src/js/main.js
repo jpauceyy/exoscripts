@@ -9,6 +9,7 @@ import { initReveals } from './reveal.js';
 import { initPins } from './pins.js';
 import { initSliders } from './slider.js';
 import { initSplash } from './splash.js';
+import { initKineticGrid } from './kinetic-grid.js';
 
 gsap.registerPlugin(ScrollTrigger);
 ScrollTrigger.config({ ignoreMobileResize: true });
@@ -49,6 +50,7 @@ if (html.classList.contains('exo-3d') && !hasStage) {
 }
 
 initSplash();
+initKineticGrid();
 initConsent();
 initAnalytics();
 
