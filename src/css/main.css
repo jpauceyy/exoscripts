@@ -1808,3 +1808,11 @@
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Every paragraph shares the body copy size (matches .exp-panel__caption).
+   Lives in the utilities layer so it overrides per-component font sizes. */
+@layer utilities {
+  p {
+    font-size: var(--step-0);
+  }
+}
