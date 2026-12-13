@@ -18,4 +18,4 @@ npm run preview
 
 ## Before launch
 1. Replace `https://exoscripts.com` (canonicals, OG, JSON-LD, sitemap, robots) if the domain differs.
-3. Have the legal text reviewed — it is a template, not legal advice.
+2. Have the legal text reviewed — it is a template, not legal advice.
